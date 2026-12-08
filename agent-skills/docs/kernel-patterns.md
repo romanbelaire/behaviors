@@ -1,6 +1,6 @@
 # Kernel + grader design patterns
 
-Skills pick a **pattern** by name; `reasoning_cot.behaviors` owns the deterministic code. Prefer **ground_truth** fields, never “gold”.
+Skills pick a **pattern** by name; `reasoning_cot.behaviors` owns the deterministic code.
 
 Canonical table also lives in `src/reasoning_cot/behaviors/kernels.py` (`KERNEL_PATTERNS`) and `membership.py`.
 

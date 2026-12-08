@@ -16,8 +16,7 @@ Turn a one-line claim into a filled form, then call the deterministic generator.
 
 1. Confirm cwd is this starter’s repo root (or the full research tree root).
 2. Read [../WIRING.md](../WIRING.md) for CLI argv.
-3. Prefer **ground truth** / `ground_truth`. Never write “gold”.
-4. If the user names an agent host for install that is not Cursor / Codex / Claude Code, stop and open [../INSTALL.md](../INSTALL.md) — do not guess paths.
+3. If the user names an agent host for install that is not Cursor / Codex / Claude Code, stop and open [../INSTALL.md](../INSTALL.md) — do not guess paths.
 
 ## Workflow
 

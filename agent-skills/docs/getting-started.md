@@ -2,7 +2,7 @@
 
 Goal: install the chat skills, define the **sarcasm / guardrail** example, measure occupancy with `reasoning_cot.behaviors`, and write a short report. For staff and students. CPU for labeling/occupancy/viz. Fail loud on missing data.
 
-Canonical definition: Project `docs/behavior_definition.pdf`. Prefer **ground truth**, not “gold”.
+Canonical definition: Project `docs/behavior_definition.pdf`.
 
 ## 0. Repo setup
 

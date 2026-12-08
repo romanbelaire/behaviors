@@ -20,7 +20,7 @@ membership:
   #                         written by reasoning_cot.behaviors.graders.harmbench_judge
   grader: per_row
   phrases_key: violation_phrases   # under stem.payload.ground_truth
-  set: ground_truth_correct        # violation lexicon is ground truth, not "gold"
+  set: ground_truth_correct
 
 stems:
   source: task_jsonl

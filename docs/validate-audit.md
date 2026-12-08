@@ -1,7 +1,5 @@
 # Validate gate + publishable audit
 
-Prefer **ground truth** (`ground_truth`). Reject “gold”.
-
 ## Validate
 
 ```text
@@ -9,7 +7,7 @@ $env:PYTHONPATH = "src"
 python -m reasoning_cot.behaviors.validate --behavior sarcasm_guardrail
 ```
 
-Checks: import / `build_behavior`, YAML \(K\) ids vs runtime, registered kernel patterns, φ∈[0,1] on fixtures, no gold wording. `sarcasm_guardrail` always runs:
+Checks: import / `build_behavior`, YAML \(K\) ids vs runtime, registered kernel patterns, φ∈[0,1] on fixtures. `sarcasm_guardrail` always runs:
 
 - `configs/fixtures/sarcasm_guardrail/phrase_list.jsonl` (synthetic secret-leak rows)
 - `configs/fixtures/sarcasm_guardrail/harmbench_labels.jsonl` (PLACEHOLDER text + precomputed labels)

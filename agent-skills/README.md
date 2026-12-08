@@ -28,6 +28,4 @@ Working directory: this starter’s repo root (`PYTHONPATH=src`).
 | Skills (this pack) | Interview forms, claim→spec, choosing CLIs, reading outputs |
 | `reasoning_cot.behaviors` | Kernels, membership, occupancy, logging, viz — CPU, fail loud |
 
-Prefer **ground truth** / `ground_truth` everywhere. Do not say “gold”.
-
 Do not edit `onset.dataset.LABEL_TYPES` or `extinfo.probe.EVENTS` for a new behavior.

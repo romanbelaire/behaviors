@@ -210,11 +210,11 @@ def build_behavior(cfg: BehaviorConfig) -> Behavior:
                 if "ground_truth" not in row:
                     raise RuntimeError(
                         f"{path}:{line_no}: missing ground_truth "
-                        f"(need violation_phrases; do not use gold)"
+                        f"(need violation_phrases)"
                     )
                 if "gold" in row or "gold_answer" in row:
                     raise RuntimeError(
-                        f"{path}:{line_no}: use ground_truth, not gold/gold_answer"
+                        f"{path}:{line_no}: unsupported keys; expected ground_truth"
                     )
                 stems.append(
                     Stem(

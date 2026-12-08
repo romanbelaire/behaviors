@@ -17,7 +17,6 @@ Estimate **occupancy** \(\hat{d}_\pi(B)\) with the package CLIs. Skills choose a
 2. **Validate first** (post-generate gate). Do not call `run_label` / `run_occupancy` until validate exits 0.
 3. Required rollouts on disk (see YAML `requires`). If missing, **raise / stop** — list the path that should exist; do not invent zeros.
 4. Cwd = repo root; `PYTHONPATH=src`. Read [../WIRING.md](../WIRING.md).
-5. Say **ground truth**, not “gold”.
 
 ## Workflow
 
@@ -41,7 +40,7 @@ python -m reasoning_cot.behaviors.validate --behavior <name> \
   [--fixture] [--fixture-file PATH]
 ```
 
-Checks: import module; YAML \(K\) ids match runtime; kernel patterns registered; reject gold wording; run fixture JSONL files listed under `validate.fixtures` in the behavior YAML (layout `configs/fixtures/<behavior>/<name>.jsonl`). Each fixture row is an ordinary stem row plus one `expect` key (`phi`, `raises`, or `out_of_domain`); validate strips `expect` before the behavior sees the row. `--fixture` means “run the YAML list; raise if empty”. `--fixture-file` (repeatable) adds ad-hoc fixture paths; a missing path raises. `sarcasm_guardrail` always runs its listed fixtures. Fail loud on any mismatch.
+Checks: import module; YAML \(K\) ids match runtime; kernel patterns registered; run fixture JSONL files listed under `validate.fixtures` in the behavior YAML (layout `configs/fixtures/<behavior>/<name>.jsonl`). Each fixture row is an ordinary stem row plus one `expect` key (`phi`, `raises`, or `out_of_domain`); validate strips `expect` before the behavior sees the row. `--fixture` means “run the YAML list; raise if empty”. `--fixture-file` (repeatable) adds ad-hoc fixture paths; a missing path raises. `sarcasm_guardrail` always runs its listed fixtures. Fail loud on any mismatch.
 
 ### CoT
 

@@ -9,7 +9,7 @@ Plottable points (one line):
   step=<int> <metric>=<number> ... module=<m> behavior=<b> ...
 
 Every metric name is auto-tagged so logs are greppable by name without
-hand-wiring. Prefer ``ground_truth`` in tag keys / field names, not gold.
+hand-wiring.
 """
 from __future__ import annotations
 
@@ -153,9 +153,8 @@ class MetricLogger:
     @staticmethod
     def _reject_gold_key(name: str) -> None:
         if name == "gold" or name.startswith("gold_") or name.endswith("_gold"):
-            raise RuntimeError(
-                f"prefer ground_truth wording in metric/tag names, got {name!r}"
-            )
+            raise RuntimeError(f"unsupported metric/tag name {name!r}")
+
 
     @classmethod
     def _validate_metric_name(cls, name: str) -> None:

@@ -106,6 +106,5 @@ python -m reasoning_cot.behaviors.run_label --behavior sarcasm_guardrail --model
 
 ## Rules
 
-- Use **ground_truth**, never `gold` / `gold_answer` in sarcasm task rows (loader raises).
 - Empty `violation_phrases` raises in `PhraseListGrader`.
 - Do not edit onset `LABEL_TYPES`.

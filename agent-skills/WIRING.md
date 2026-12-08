@@ -2,8 +2,6 @@
 
 Skills never reimplement occupancy. They fill a form, then run these modules from the **repo root** with `PYTHONPATH=src` (or an editable install). CPU only. Missing sidecars must raise — do not catch and invent defaults.
 
-Prefer field name **`ground_truth`** in YAML, JSON, and prose. Reject “gold”.
-
 ## Environment
 
 ```text
@@ -37,7 +35,7 @@ python -m reasoning_cot.behaviors.validate --behavior <name> \
   [--out <validate.json>] [--fixture] [--fixture-file PATH]
 ```
 
-Import module; YAML \(K\) ids match runtime; kernel patterns registered; reject gold wording. Runs every fixture path listed under the behavior YAML block:
+Import module; YAML \(K\) ids match runtime; kernel patterns registered. Runs every fixture path listed under the behavior YAML block:
 
 ```yaml
 validate:

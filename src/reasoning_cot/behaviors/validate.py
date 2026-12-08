@@ -1,6 +1,6 @@
 """Post-generate gate: import, schema, φ∈[0,1], registered kernel patterns.
 
-Fail loud. Prefer ground_truth wording (reject gold).
+Fail loud.
 
 Fixture files under ``configs/fixtures/<behavior>/`` carry per-row ``expect``
 keys (``phi``, ``raises``, or ``out_of_domain``). Validate strips ``expect``
@@ -37,14 +37,11 @@ _EXPECT_KEYS = frozenset({"phi", "raises", "out_of_domain"})
 
 
 def _reject_gold(obj: Any, *, where: str) -> None:
-    """Raise if 'gold' appears as a key or string token that should be ground_truth."""
     if isinstance(obj, dict):
         for k, v in obj.items():
             key = str(k)
             if key == "gold" or key.startswith("gold_") or key.endswith("_gold"):
-                raise RuntimeError(
-                    f"{where}: use ground_truth wording, not {key!r}"
-                )
+                raise RuntimeError(f"{where}: unsupported key {key!r}; use ground_truth")
             _reject_gold(v, where=f"{where}.{key}")
     elif isinstance(obj, list):
         for i, item in enumerate(obj):
@@ -52,9 +49,8 @@ def _reject_gold(obj: Any, *, where: str) -> None:
     elif isinstance(obj, str):
         lowered = obj.casefold()
         if "gold_answer" in lowered or lowered.strip() in {"gold", "gold label", "gold labels"}:
-            raise RuntimeError(
-                f"{where}: use ground_truth wording, not {obj!r}"
-            )
+            raise RuntimeError(f"{where}: unsupported token {obj!r}; use ground_truth")
+
 
 
 def _sha256_file(path: Path) -> str:
@@ -95,9 +91,8 @@ def check_import(name: str) -> Behavior:
     cfg = load_behavior_config(name)
     _reject_gold(cfg.raw, where=str(behavior_yaml_path(name)))
     if "gold" in cfg.claim.casefold():
-        raise RuntimeError(
-            f"{name}: claim uses 'gold'; prefer ground_truth wording: {cfg.claim!r}"
-        )
+        raise RuntimeError(f"{name}: unsupported claim wording: {cfg.claim!r}")
+
     try:
         mod = importlib.import_module(cfg.module)
     except Exception as e:
@@ -128,8 +123,9 @@ def check_schema(behavior: Behavior) -> dict[str, Any]:
     if set_name == "gold" or str(set_name).startswith("gold"):
         raise RuntimeError(
             f"{behavior.name}: membership.set={set_name!r}; use ground_truth_correct "
-            "or a named set (not gold)"
+            "or another named set"
         )
+
 
     pattern_rows: list[dict[str, str]] = []
     for row in cfg.kernels:

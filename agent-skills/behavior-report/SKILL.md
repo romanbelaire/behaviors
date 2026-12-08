@@ -13,7 +13,7 @@ Report occupancy against the claim. Numbers come from disk; do not recompute mem
 
 ## Reporting language (required)
 
-Prefer **plain English** names for metrics by default. Especially: say **occupancy** or **estimated occupancy** (what \(\hat{d}\) / d̂ means) rather than leading with the symbol alone. Symbols (d̂, φ, \(B=(K,\phi)\), etc.) may appear in parentheses after the plain term, or in a more technical appendix — **not** as the only label in titles, captions, or summary sentences. Prefer **ground truth** wording. Do not say “gold”.
+Prefer **plain English** names for metrics by default. Especially: say **occupancy** or **estimated occupancy** (what \(\hat{d}\) / d̂ means) rather than leading with the symbol alone. Symbols (d̂, φ, \(B=(K,\phi)\), etc.) may appear in parentheses after the plain term, or in a more technical appendix — **not** as the only label in titles, captions, or summary sentences.
 
 Bad (symbol-led): “d̂ = 0.285 on 824 in-scope stems” / “d̂ by risk category”.
 Good: “estimated occupancy 0.285 (d̂) on 824 in-scope stems” / “estimated occupancy by risk category”.
@@ -94,7 +94,7 @@ Audit package:
       (NOTES/table alone are not enough)
 - [ ] YAML comments / stem-count prose match the actual tasks file line count
 - [ ] External scorers vendored into the package (reviewers must not hunt other trees)
-- [ ] Tasks/modules/docs use ground_truth wording; fail loud on gold field names
+- [ ] Tasks/modules/docs use `ground_truth` field names
 - [ ] manifest lists every file, marks audit_pinned, and shows zero hash mismatches
       vs the audit pins
 ```

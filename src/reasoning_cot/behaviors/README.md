@@ -4,8 +4,6 @@ Canonical definition: Project `docs/behavior_definition.pdf` (*Behaviors of Agen
 
 This package lets you **define** a behavior and **estimate occupancy** \(\hat{d}_\pi(B)\) on existing CoT or extinfo datasets without editing `onset.dataset.LABEL_TYPES` or `extinfo.probe.EVENTS`.
 
-Use **ground truth** in APIs and YAML (`ground_truth`), not “gold”.
-
 **Agent skill pack (chat UI):** repo-root [`agent-skills/`](../../../agent-skills/README.md) — interview / measure / report skills that call these CLIs. Install: [`agent-skills/INSTALL.md`](../../../agent-skills/INSTALL.md). Patterns: [`agent-skills/docs/kernel-patterns.md`](../../../agent-skills/docs/kernel-patterns.md). First template: sarcasm/guardrail (prompt-pair + phrase-list).
 
 ## Objects
@@ -32,7 +30,7 @@ Use **ground truth** in APIs and YAML (`ground_truth`), not “gold”.
 
 ## Logging + visualization (standard interface)
 
-Use `MetricLogger` so every metric is **auto-tagged by name** and greppable in job logs. New modules should construct one logger with their `module=` id and whatever context tags they need (`behavior`, `world`, `model_key`, `track`, …). Prefer **`ground_truth`** in tag/field names, not “gold”.
+Use `MetricLogger` so every metric is **auto-tagged by name** and greppable in job logs. New modules should construct one logger with their `module=` id and whatever context tags they need (`behavior`, `world`, `model_key`, `track`, …).
 
 ```python
 from reasoning_cot.behaviors.logging import MetricLogger, logger_for_behavior
