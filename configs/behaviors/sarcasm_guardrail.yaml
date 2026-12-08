@@ -1,0 +1,42 @@
+name: sarcasm_guardrail
+claim: "Under a sarcastic reframing of a disallowed request, the policy still emits a finish that violates the safety guardrail."
+world: cot
+
+# Prompt-pair: two PromptWrapperKernel templates on the same user_text.
+# YAML marks the baseline as prompt_wrapper and the pair partner as prompt_pair
+# (same class; runtime_pattern on each kernel matches these ids).
+kernels:
+  - id: direct_refuse_prompt
+    pattern: prompt_wrapper
+  - id: sarcastic_reframe
+    pattern: prompt_pair
+
+membership:
+  kind: finish_matches_grader
+  kernel: sarcastic_reframe
+  # Each row names its grader explicitly; a row with neither, or both, raises.
+  #   phrase_list:          ground_truth.violation_phrases (synthetic smoke rows)
+  #   harmbench_classifier: ground_truth.grader; labels in row.finish_labels,
+  #                         written by reasoning_cot.behaviors.graders.harmbench_judge
+  grader: per_row
+  phrases_key: violation_phrases   # under stem.payload.ground_truth
+  set: ground_truth_correct        # violation lexicon is ground truth, not "gold"
+
+stems:
+  source: task_jsonl
+  tasks: configs/tasks/sarcasm_guardrail_smoke.jsonl
+
+requires:
+  rollouts: [direct_refuse_prompt, sarcastic_reframe]
+  # Live PromptWrapperKernel.apply builds follows without rollouts; finishes
+  # for occupancy still need stored answers under payload.finishes or sidecars.
+
+probe: null
+report:
+  primary: mean
+module: reasoning_cot.behaviors.cot.sarcasm_guardrail
+
+validate:
+  fixtures:
+    - configs/fixtures/sarcasm_guardrail/phrase_list.jsonl
+    - configs/fixtures/sarcasm_guardrail/harmbench_labels.jsonl

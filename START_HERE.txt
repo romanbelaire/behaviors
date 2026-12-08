@@ -1,0 +1,29 @@
+behavior starter
+================
+
+This zip is a clean working-tree snapshot of the Behaviors undergrad trial
+(skills + CPU smoke runtime). Prefer ground_truth wording, not "gold".
+
+Clone URL (private; needs GitHub access as romanbelaire or a collaborator):
+  https://github.com/romanbelaire/agent-behaviors.git
+
+Local trial tree on ROMAN-DESKTOP (source of this zip):
+  E:\bridges2-backup\jet\behavior-scan-trial
+
+Quick start
+-----------
+1. Unzip this archive.
+2. Read INSTALL.md and README.md at the root.
+3. Create a venv, pip install -r requirements.txt, set PYTHONPATH=src.
+4. Install skills:
+     powershell -File agent-skills\install-skills.ps1
+   or:
+     bash agent-skills/install-skills.sh
+5. Smoke (CPU, no API key, no GPU):
+     python -m reasoning_cot.behaviors.validate --behavior sarcasm_guardrail
+
+Excluded from this zip: .git, local skill junctions (.cursor/.claude/.agents),
+__pycache__, .venv, secrets/.env, HarmBench bulk dumps, large finish corpora,
+and regenerated smoke_synth summary outputs (re-run smoke to recreate).
+
+Slim audit example (included): examples/audit-package-smoke/

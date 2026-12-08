@@ -1,0 +1,5 @@
+# Trial models. smoke_synth needs no API key (finishes live in the task JSONL).
+models:
+  smoke_synth:
+    kind: synthetic
+    notes: "Inline finishes in configs/tasks/sarcasm_guardrail_smoke.jsonl"
