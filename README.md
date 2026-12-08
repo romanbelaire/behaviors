@@ -1,15 +1,9 @@
 # Behavior starter
 
-Getting-started cut of the **Behaviors** skill pack + `reasoning_cot.behaviors` runtime. For staff and students.
-
-Measure a claim as \(B=(K,\phi)\), validate fixtures, then estimate occupancy \(\hat{d}_\pi(B)\) on CPU with the **sarcasm / guardrail** prompt-pair example. Prefer **ground truth** wording (`ground_truth`), not “gold”.
-
-This tree is a cut of `reasoning-cot`. It does **not** ship secrets (`cmuai` / `hf` / `ndif`), live API collectors, or full HarmBench reply dumps.
-
 ## Clone / unzip
 
 ```text
-git clone <this-repo-url> behavior
+git clone git@cement.andrew.cmu.edu:rbelaire/behavior.git behavior
 cd behavior
 ```
 
@@ -88,9 +82,3 @@ docs/                  # validate + audit notes for this trial
 - [agent-skills/docs/templates/sarcasm-guardrail.md](agent-skills/docs/templates/sarcasm-guardrail.md)
 - [docs/validate-audit.md](docs/validate-audit.md)
 - [examples/audit-package-smoke/README.md](examples/audit-package-smoke/README.md)
-
-## Out of scope
-
-- GPU / NDIF / Hugging Face tokens
-- Full HarmBench task replies (harmful content)
-- `future_flip` / extinfo utilization rollouts (need the full research tree)

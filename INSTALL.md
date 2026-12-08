@@ -5,7 +5,7 @@ Working directory: the starter repo root (after clone or unzip).
 ## 1. Clone or unzip
 
 ```bash
-git clone <this-repo-url> behavior
+git clone git@cement.andrew.cmu.edu:rbelaire/behavior.git behavior
 cd behavior
 ```
 
