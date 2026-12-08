@@ -7,7 +7,7 @@ Prefer field name **`ground_truth`** in YAML, JSON, and prose. Reject “gold”
 ## Environment
 
 ```text
-cd <behavior-scan-trial-repo-root>
+cd <starter-repo-root>
 # either:
 set PYTHONPATH=src          # Windows cmd
 $env:PYTHONPATH = "src"     # PowerShell

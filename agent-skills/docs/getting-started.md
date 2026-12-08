@@ -1,13 +1,13 @@
-# Undergrad walkthrough: Behaviors + skill pack
+# Getting started: Behaviors + skill pack
 
-Goal: install the chat skills, define the **sarcasm / guardrail** example, measure occupancy with `reasoning_cot.behaviors`, and write a short report. CPU for labeling/occupancy/viz. Fail loud on missing data.
+Goal: install the chat skills, define the **sarcasm / guardrail** example, measure occupancy with `reasoning_cot.behaviors`, and write a short report. For staff and students. CPU for labeling/occupancy/viz. Fail loud on missing data.
 
 Canonical definition: Project `docs/behavior_definition.pdf`. Prefer **ground truth**, not “gold”.
 
 ## 0. Repo setup
 
 ```text
-cd <path-to>/behavior-scan-trial
+# From the repo root (clone or unzip here):
 # Windows PowerShell:
 $env:PYTHONPATH = "src"
 ```

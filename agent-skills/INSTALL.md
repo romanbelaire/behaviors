@@ -9,7 +9,7 @@ Canonical pack root (do not move skills out of tree without updating this file):
   behavior-report/
 ```
 
-Each host discovers **one directory per skill** that contains `SKILL.md`. Symlink / junction (or copy) those three folders into the host path below. Relative paths in the skills assume the agent’s cwd is the `behavior-scan-trial` repo root.
+Each host discovers **one directory per skill** that contains `SKILL.md`. Symlink / junction (or copy) those three folders into the host path below. Relative paths in the skills assume the agent’s cwd is this starter’s repo root.
 
 ## Local host paths (not committed)
 

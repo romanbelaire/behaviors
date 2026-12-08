@@ -45,10 +45,10 @@ def repo_root() -> Path:
 def portable_repo_path(path: Path | str) -> str:
     """Repo-/package-relative path with forward slashes; absolute only if outside root.
 
-    Audit and validate reports must not pin a live host path such as
-    ``E:\\…\\reasoning-cot\\configs\\fixtures\\…``. A reviewer opening the
-    audit package (or another checkout) resolves the same relative string
-    against that tree.
+    Audit and validate reports must not pin a live host absolute path such as
+    ``/abs/host/.../configs/fixtures/...``. A reviewer opening the audit
+    package (or another checkout) resolves the same relative string against
+    that tree.
     """
     p = Path(path).resolve()
     try:

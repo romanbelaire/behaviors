@@ -1,7 +1,7 @@
 [project]
 name = "behavior-scan-trial"
 version = "0.1.0"
-description = "Undergrad trial: Behaviors skills + sarcasm_guardrail smoke (CPU)."
+description = "Behavior starter: skills + sarcasm_guardrail smoke (CPU). For staff and students."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

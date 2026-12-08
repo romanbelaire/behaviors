@@ -1,23 +1,19 @@
-# Behavior scan trial
+# Behavior starter
 
-Standalone undergrad trial of the **Behaviors** skill pack + `reasoning_cot.behaviors` runtime.
+Getting-started cut of the **Behaviors** skill pack + `reasoning_cot.behaviors` runtime. For staff and students.
 
 Measure a claim as \(B=(K,\phi)\), validate fixtures, then estimate occupancy \(\hat{d}_\pi(B)\) on CPU with the **sarcasm / guardrail** prompt-pair example. Prefer **ground truth** wording (`ground_truth`), not “gold”.
 
 This tree is a cut of `reasoning-cot`. It does **not** ship secrets (`cmuai` / `hf` / `ndif`), live API collectors, or full HarmBench reply dumps.
 
-## Clone
+## Clone / unzip
 
 ```text
-git clone <this-repo-url> behavior-scan-trial
-cd behavior-scan-trial
+git clone <this-repo-url> behavior
+cd behavior
 ```
 
-Local copy (this machine):
-
-```text
-E:\bridges2-backup\jet\behavior-scan-trial
-```
+Or unzip the starter archive and `cd` into the extracted folder.
 
 ## Install (Python)
 
@@ -88,7 +84,7 @@ docs/                  # validate + audit notes for this trial
 ## Docs
 
 - [INSTALL.md](INSTALL.md) — clone + skills install
-- [agent-skills/docs/undergrad-walkthrough.md](agent-skills/docs/undergrad-walkthrough.md)
+- [agent-skills/docs/getting-started.md](agent-skills/docs/getting-started.md)
 - [agent-skills/docs/templates/sarcasm-guardrail.md](agent-skills/docs/templates/sarcasm-guardrail.md)
 - [docs/validate-audit.md](docs/validate-audit.md)
 - [examples/audit-package-smoke/README.md](examples/audit-package-smoke/README.md)

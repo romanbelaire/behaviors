@@ -14,7 +14,7 @@ Turn a one-line claim into a filled form, then call the deterministic generator.
 
 ## Before anything else
 
-1. Confirm cwd is the `reasoning-cot` repo root (or set paths absolutely).
+1. Confirm cwd is this starter’s repo root (or the full research tree root).
 2. Read [../WIRING.md](../WIRING.md) for CLI argv.
 3. Prefer **ground truth** / `ground_truth`. Never write “gold”.
 4. If the user names an agent host for install that is not Cursor / Codex / Claude Code, stop and open [../INSTALL.md](../INSTALL.md) — do not guess paths.
@@ -82,7 +82,7 @@ Patch `configs/behaviors/<name>.yaml` with claim, kernels, membership, stems, re
 
 ### Step 5 — Hand off
 
-Tell the user to run **behavior-measure** once rollouts exist (or after collecting them with existing runners). Point at [../docs/undergrad-walkthrough.md](../docs/undergrad-walkthrough.md).
+Tell the user to run **behavior-measure** once rollouts exist (or after collecting them with existing runners). Point at [../docs/getting-started.md](../docs/getting-started.md).
 
 ## Additional resources
 

@@ -1,5 +1,5 @@
 ﻿# Install project skill junctions for Cursor / Claude Code / Codex.
-# Run from the repo root (behavior-scan-trial or reasoning-cot):
+# Run from the starter (or full research) repo root:
 #   powershell -File agent-skills\install-skills.ps1
 # Host skill paths are local (gitignored). Windows junctions are not durable in git.
 # Fail loud: unknown -Hosts values stop; missing SKILL.md after install stops.

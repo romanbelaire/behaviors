@@ -1,19 +1,15 @@
 # Install: clone + skills
 
-Working directory after clone: the `behavior-scan-trial` repo root.
+Working directory: the starter repo root (after clone or unzip).
 
-## 1. Clone the trial repo
+## 1. Clone or unzip
 
 ```bash
-git clone <this-repo-url> behavior-scan-trial
-cd behavior-scan-trial
+git clone <this-repo-url> behavior
+cd behavior
 ```
 
-Or copy the folder that already exists on the research machine:
-
-```text
-E:\bridges2-backup\jet\behavior-scan-trial
-```
+Or unzip the starter archive here and `cd` into the extracted folder.
 
 ## 2. Python env
 

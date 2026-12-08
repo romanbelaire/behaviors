@@ -75,7 +75,7 @@ Figures land under `data/summaries/behaviors/<model>/figures/<behavior>/` (`phi_
 
 Extending: import `MetricLogger`, pass a new `module=` string, call `metric`/`summary` with your names — tags and search work without editing the logger.
 
-## Undergrad checklist: add a behavior
+## Checklist: add a behavior
 
 1. **Name the claim** in one sentence.
 2. **Write \(B=(K,\phi)\)** on paper: kernels (what each edit does) and the membership formula on the response profile.

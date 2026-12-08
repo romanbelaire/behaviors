@@ -20,8 +20,6 @@ Regenerate locally with the smoke commands in the repo root [README.md](../../RE
 
 ## Pointer (full research tree)
 
-```text
-E:\bridges2-backup\jet\reasoning-cot\data\audit_packages\
-```
+Full research audit packages live under `data/audit_packages/` in the private `reasoning-cot` tree (not shipped here).
 
-Do not copy HarmBench graded replies into this trial repo.
+Do not copy HarmBench graded replies into this starter.

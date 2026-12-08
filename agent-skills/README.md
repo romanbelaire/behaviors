@@ -2,7 +2,7 @@
 
 Chat-side skills that turn a claim into a measurable behavior \(B=(K,\phi)\). Deterministic work stays in `reasoning_cot.behaviors` (`generate` / `validate` / `run_label` / `run_occupancy` / `viz`). Skills only do cheap claim→spec translation and then call those CLIs. **Validate before measure.** Occupancy writes a publishable `*_audit.json`.
 
-Working directory: the `behavior-scan-trial` repo root (`PYTHONPATH=src`).
+Working directory: this starter’s repo root (`PYTHONPATH=src`).
 
 ## Skills
 
@@ -14,7 +14,7 @@ Working directory: the `behavior-scan-trial` repo root (`PYTHONPATH=src`).
 
 ## Docs
 
-- [Undergrad walkthrough](docs/undergrad-walkthrough.md) — install → sarcasm example → measure → report
+- [Getting started](docs/getting-started.md) — install → sarcasm example → measure → report
 - [Kernel + grader patterns](docs/kernel-patterns.md) — prompt-pair, truncate-early, ENV replace, phrase-list
 - [Sarcasm / guardrail template](docs/templates/sarcasm-guardrail.md) — first prompt-pair + phrase-list instance
 - [WIRING.md](WIRING.md) — exact CLI argv the skills must run
