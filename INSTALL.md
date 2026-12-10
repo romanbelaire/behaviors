@@ -1,17 +1,29 @@
-# Install: clone + skills
+# Install: agent-first + skills
 
 Working directory: the starter repo root (after clone or unzip).
 
-## 1. Clone or unzip
+## 1. Open the repo (agent UI)
+
+Preferred: open this folder as the coding-agent workspace. If a clone is still needed, have the agent clone the private GitHub repo:
 
 ```bash
-git clone git@cement.andrew.cmu.edu:rbelaire/behavior.git behavior
+git clone git@github.com:romanbelaire/behaviors.git behavior
 cd behavior
 ```
 
-Or unzip the starter archive here and `cd` into the extracted folder.
+HTTPS: `https://github.com/romanbelaire/behaviors.git`. Or unzip the starter archive and `cd` into the extracted folder.
 
-## 2. Python env
+Then paste a single install prompt, for example:
+
+```text
+From the repo root: create a Python venv, pip install -r requirements.txt,
+set PYTHONPATH=src, run agent-skills/install-skills.ps1 (Windows) or
+agent-skills/install-skills.sh (Unix), then confirm
+list_behavior_names() prints ['sarcasm_guardrail'] and smoke-validate
+sarcasm_guardrail. Fail loud. No GPU. No defensive workarounds.
+```
+
+## 2. Python env (what the agent / shell must do)
 
 ```powershell
 python -m venv .venv
@@ -27,7 +39,7 @@ pip install -r requirements.txt
 export PYTHONPATH=src
 ```
 
-No API keys. Do not place `cmuai`, `hf`, or `ndif` secret files in this tree.
+No API keys. Do not place secret files in this tree.
 
 ## 3. Install the three agent skills
 

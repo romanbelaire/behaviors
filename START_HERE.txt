@@ -1,22 +1,28 @@
 behavior starter
 ================
 
-Cement (CMU Gogs):
-  git clone git@cement.andrew.cmu.edu:rbelaire/behavior.git
-  cd behavior
+Private GitHub:
+  git clone git@github.com:romanbelaire/behaviors.git
+  # or: https://github.com/romanbelaire/behaviors.git
+  cd behaviors
 
 Or unzip the starter archive and cd into the extracted folder.
 
-Quick start
------------
-1. Clone or unzip into a working folder; cd into the repo root.
-2. Read INSTALL.md and README.md at the root.
-3. Create a venv, pip install -r requirements.txt, set PYTHONPATH=src.
-4. Install skills:
-     powershell -File agent-skills\install-skills.ps1
-   or:
-     bash agent-skills/install-skills.sh
-5. Smoke (CPU, no API key, no GPU):
+Agent-first install
+-------------------
+1. Open this repo as the coding-agent workspace (Cursor, etc.).
+2. Ask the agent to: create a venv, pip install -r requirements.txt,
+   set PYTHONPATH=src, run agent-skills/install-skills.ps1 (or .sh),
+   and smoke-validate sarcasm_guardrail. Fail loud. No GPU.
+3. Details: README.md and INSTALL.md at the repo root.
+
+Shell fallback
+--------------
+1. Clone or unzip; cd into the repo root.
+2. python -m venv .venv; activate; pip install -r requirements.txt; PYTHONPATH=src
+3. powershell -File agent-skills\install-skills.ps1
+   or: bash agent-skills/install-skills.sh
+4. Smoke (CPU, no API key, no GPU):
      python -m reasoning_cot.behaviors.validate --behavior sarcasm_guardrail
 
 Slim audit example: examples/audit-package-smoke/
